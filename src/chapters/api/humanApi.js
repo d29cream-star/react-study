@@ -10,3 +10,5 @@ export const getHuman = (humanNo) =>
 
 //post 객체를 보내야함
 export const createHuman = (human) => api.post("/humans", human);
+
+export const deleteHuman = (humanNo) => api.delete(`/humans/${humanNo}`);

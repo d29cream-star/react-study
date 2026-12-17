@@ -1,4 +1,3 @@
-import axios from "axios";
 import { useState } from "react";
 import { getHuman } from "../api/humanApi";
 
@@ -6,6 +5,7 @@ export function HumanDetail() {
   const [humanNo, setHumanNo] = useState("");
   const [msg, setMsg] = useState("");
   const [human, setHuman] = useState(null);
+
   const handleSubmit = (e) => {
     e.preventDefault();
     //form태그 기본이벤트 제거
@@ -25,11 +25,11 @@ export function HumanDetail() {
     getHuman(humanNo)
       //.get(`http://localhost:8009/humans/${humanNo}`)
       .then((res) => {
-        // console.log(res);
+        console.log(res);
         setHuman(res);
         // setHuman(res.data.data);
         setMsg("");
-        setHuman("");
+        setHumanNo("");
       })
       .catch((err) => {
         setHuman(null);
@@ -37,6 +37,8 @@ export function HumanDetail() {
         setMsg(err.response.data.message);
       });
   };
+
+  console.log(human);
 
   return (
     <>

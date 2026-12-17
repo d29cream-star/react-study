@@ -4,6 +4,9 @@ import { HumanList } from "./chapters/humans/HumanList";
 import { HumanDetail } from "./chapters/humans/HumanDetail";
 import { HumanInsert } from "./chapters/humans/HumanInsert";
 import { Route, Routes } from "react-router";
+import { HumanDelete } from "./chapters/humans/HumanDelete";
+import { Foods } from "./chapters/foods/Foods";
+import { FoodDetail } from "./chapters/foods/FoodDetail";
 
 function App() {
   return (
@@ -23,6 +26,9 @@ function App() {
         <Route path="/humans" element={<HumanList />} />
         <Route path="/human" element={<HumanDetail />} />
         <Route path="/create" element={<HumanInsert />} />
+        <Route path="/delete" element={<HumanDelete />} />
+        <Route path="/foods" element={<Foods />} />
+        <Route path="/foods/:id" element={<FoodDetail />} />
         <Route path="*" element={<h3>존재하지 않는 페이지 입니다.</h3>} />
       </Routes>
     </>
