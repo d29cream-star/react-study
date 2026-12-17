@@ -12,3 +12,6 @@ export const getHuman = (humanNo) =>
 export const createHuman = (human) => api.post("/humans", human);
 
 export const deleteHuman = (humanNo) => api.delete(`/humans/${humanNo}`);
+
+export const updateHuman = (human) =>
+  api.patch(`/humans/${human.humanNo}`, human);

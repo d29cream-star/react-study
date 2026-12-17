@@ -27,6 +27,7 @@ function App() {
         <Route path="/human" element={<HumanDetail />} />
         <Route path="/create" element={<HumanInsert />} />
         <Route path="/delete" element={<HumanDelete />} />
+        <Route path="/update" element={<HumanUpdate />} />
         <Route path="/foods" element={<Foods />} />
         <Route path="/foods/:id" element={<FoodDetail />} />
         <Route path="*" element={<h3>존재하지 않는 페이지 입니다.</h3>} />
