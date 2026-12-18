@@ -7,30 +7,20 @@ export function HumanUpdate() {
   const [humanName, setHumanName] = useState("");
   const [humanAge, setHumanAge] = useState("");
   const [msg, setMsg] = useState("");
-  const [errors, setErrors] = useState([]);
 
   const handleSubmit = (e) => {
     e.preventDefault();
-  };
 
-  const human = {
-    humanNo: humanNo,
-    humanName: humanName,
-    humanAge: humanAge,
-  };
+    const human = {
+      humanNo: humanNo,
+      humanName: humanName,
+      humanAge: humanAge,
+    };
 
-  updateHuman(human)
-    .then((res) => {
-      setMsg("회원수정에 성공했습니다.");
-      setHumanNo("");
-      setHumanName("");
-      setHumanAge("");
-      setErrors([]);
-    })
-    .catch((err) => {
-      console.error(err.response.data);
-      setMsg(err.response.data.message);
+    updateHuman(human).then((res) => {
+      console.log(res);
     });
+  };
 
   return (
     <>

@@ -7,6 +7,7 @@ import { Route, Routes } from "react-router";
 import { HumanDelete } from "./chapters/humans/HumanDelete";
 import { Foods } from "./chapters/foods/Foods";
 import { FoodDetail } from "./chapters/foods/FoodDetail";
+import { HumanUpdate } from "./chapters/humans/HumanUpdate";
 
 function App() {
   return (

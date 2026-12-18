@@ -15,7 +15,7 @@ export function Foods() {
   useEffect(() => {
     getFoods(pageNo)
       .then((res) => {
-        console.log(res);
+        // console.log(res);
         setFoods((foods) => [...foods, ...res.item]);
         setTotalCount(res.totalCount);
       })
